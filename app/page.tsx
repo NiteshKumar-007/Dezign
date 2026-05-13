@@ -1,5 +1,9 @@
+import { EditorShell } from "@/components/editor/editor-shell";
+
 export default function Home() {
-  return(
-    <div>Dezign</div>
-);
+  return (
+    <EditorShell>
+      {/* Canvas / main editor content goes here */}
+    </EditorShell>
+  );
 }
